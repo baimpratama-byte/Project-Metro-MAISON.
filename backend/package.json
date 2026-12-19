@@ -1,0 +1,17 @@
+{
+  "name": "api-maison",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch server.js",
+    "dev:staging": "node --env-file=.env.staging --import ./staging-guard.js --watch server.js",
+    "buat-admin": "node --env-file=.env buat-admin.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.14.0"
+  }
+}
